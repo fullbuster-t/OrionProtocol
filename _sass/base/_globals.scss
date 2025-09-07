@@ -17,9 +17,9 @@ body {
     background-color: $backColor;
     color: white;
 
-    * {
-        filter: opacity(0.97) brightness(1.008); /* Aplica opacidad y aumenta el brillo */
-    }
+    /** {
+        filter: opacity(0.97) brightness(1.008); /* Aplica opacidad y aumenta el brillo 
+    }*/
 }
 
 p,
@@ -27,7 +27,7 @@ a,
 small,
 ol li,
 ul li {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
 
     @media (max-width: 768px) {
         font-size: 1.6rem;

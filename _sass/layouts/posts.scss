@@ -121,3 +121,48 @@
     border-radius: 0.5rem;
     font-size: 1.7rem;
   }
+
+.post__navigation {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 2rem;
+  gap: 5rem;
+}
+
+.post__navitem {
+  background-color: $boxColor;
+  padding: 2rem 3rem;
+  flex: 1;
+  border-radius: 1rem;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.post__navlink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.post__navlink p {
+  margin: 0;
+  text-align: center;
+}
+
+.post__symbol a {
+  font-size: 4rem;
+  color: $primaryColor;
+  text-align: center;
+}
+
+.post__navtitle {
+  color: $primaryColor;
+  font-weight: 900;
+  text-align: center;
+}

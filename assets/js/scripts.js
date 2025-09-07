@@ -1,11 +1,11 @@
 // Stars
-var totalObjetos = 1500;
-var velocidadMaxima = 1;
-var tamanoEstrella = 2.5;
-var frecuenciaParpadeo = 50000;
-var frecuenciaEstrellaFugaz = 250;
-var velocidadEstrellaFugaz = 150;
-var tamanoEstrellaFugaz = 3;
+const totalObjetos = 1500;
+const velocidadMaxima = 1;
+const tamanoEstrella = 2.5;
+const frecuenciaParpadeo = 50000;
+const frecuenciaEstrellaFugaz = 250;
+const velocidadEstrellaFugaz = 150;
+const tamanoEstrellaFugaz = 3;
 
 window.requestAnimFrame = (function() {
     return  window.requestAnimationFrame       ||
@@ -16,7 +16,7 @@ window.requestAnimFrame = (function() {
             };
 })();
 
-var canvas = document.getElementById('field');
+const canvas = document.getElementById('field');
 canvas.width = document.width || 1024;
 canvas.height = document.height || 768;
 var ctx = canvas.getContext("2d");
@@ -103,6 +103,27 @@ function EstrellaFugaz() {
         }
     };
 }
+
+// Desplegar y ocultar menú hamburguesa
+const headerNav = document.querySelector('#header__nav');
+const headerOpen = document.querySelector('#header__open');
+const headerClose = document.querySelector('#header__close');
+const headerLinks = document.querySelectorAll('.header__links a');
+
+/** Desplegar y ocultar menu hamburguesa **/
+headerOpen.addEventListener("click", () => {
+    headerNav.classList.add("visible");
+})
+
+headerClose.addEventListener("click", () => {
+    headerNav.classList.remove("visible");
+})
+
+headerLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        headerNav.classList.remove("visible");
+    });
+});
 
 // Arreglo de frases
 const frases = [
