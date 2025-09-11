@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Aprende los comandos esenciales para empezar con Git. Esta guía te enseña a verificar la instalación y a configurar tu nombre de usuario y correo electrónico, pasos clave para tu primer repositorio.
 description: Este post es una guía rápida y práctica para quienes se inician en el mundo de Git.....
-img: /assets/img/git-002.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-002.webp
 ---
 
 --- 
@@ -21,7 +21,7 @@ Para asegurarte de que Git está correctamente instalado y conocer la versión q
 git --version
 ```
 
-![alt text](/assets/img/git-001-1.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-001-1.webp){: width="600" }
 
 Si necesitas ayuda o quieres explorar otros comandos, Git cuenta con una función de ayuda integrada. Al ejecutar el comando **git help**, se mostrará una lista de los comandos disponibles y una breve descripción de su funcionalidad. Esto es muy útil cuando buscas una referencia rápida.
 
@@ -29,7 +29,7 @@ Si necesitas ayuda o quieres explorar otros comandos, Git cuenta con una funció
 git help
 ```
 
-![alt text](/assets/img/git-001-2.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-001-2.webp){: width="600" }
 
 #### Configuración de usuario
 Antes de interactuar con cualquier repositorio, es crucial que Git sepa quién eres. Esto se logra mediante una configuración personal que asociará tus acciones (como commits) a tu identidad. Para ello, debes configurar tu nombre de usuario y tu correo electrónico.

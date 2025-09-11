@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Aprende los comandos esenciales de Git como init, status, add y commit con esta guía práctica. Un tutorial ideal para principiantes que buscan empezar con el control de versiones.
 description: En el mundo de Git y GitHub, los proyectos se organizan en carpetas, aunque a estas se les denomina comúnmente repositorios.....
-img: /assets/img/git-003.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-003.webp
 ---
 
 ---
@@ -23,9 +23,9 @@ Para este tutorial, utilizaremos una carpeta de ejemplo. Puedes descargarla y ab
 cd /ruta a la carpeta
 ```
 
-![alt text](/assets/img/git-003-8.webp){: width="300" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-8.webp){: width="300" }
 
-![alt text](/assets/img/git-003-9.webp){: width="600" }  
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-9.webp){: width="600" }  
 
 Una vez dentro, estamos listos para comenzar.
 
@@ -37,7 +37,7 @@ Una vez dentro, estamos listos para comenzar.
     git init
     ```
 
-    ![alt text](/assets/img/git-003-1.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-1.webp){: width="700" }
 
     Al ejecutarlo, Git crea una **rama principal** por defecto, que tradicionalmente se llamaba master. Actualmente, la industria prefiere usar main para evitar connotaciones negativas. Puedes configurar esto globalmente con el siguiente comando:
 
@@ -47,12 +47,12 @@ Una vez dentro, estamos listos para comenzar.
 
     Tras la inicialización, Git crea una carpeta oculta llamada .git en tu directorio. Esta carpeta es crucial, ya que almacena todo el **historial de versiones**, los estados y los cambios. ¡Es fundamental no borrarla!
 
-    ![alt text](/assets/img/git-003-2.webp){: width="300" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-2.webp){: width="300" }
 
 2. git status  
     Este comando es tu mejor aliado. Proporciona información sobre el estado actual de tu repositorio: en qué rama te encuentras y qué archivos han sido modificados, agregados o aún no están bajo el **control de Git**.
 
-    ![alt text](/assets/img/git-003-3.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-3.webp){: width="700" }
 
     Como puedes ver en la imagen, todos los archivos están en rojo, indicando que aún no han sido "rastreados" por Git.
 
@@ -65,7 +65,7 @@ Una vez dentro, estamos listos para comenzar.
     git add nombre_del_archivo.extensión
     ```
 
-    ![alt text](/assets/img/git-003-4.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-4.webp){: width="700" }
 
     - Agregar todos los archivos nuevos y modificados:    
     Si tienes muchos archivos, agregarlos uno por uno es tedioso. Para agregar todos los cambios de golpe, usa el siguiente comando:
@@ -74,9 +74,9 @@ Una vez dentro, estamos listos para comenzar.
     git add .
     ```
 
-    ![alt text](/assets/img/git-003-5.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-5.webp){: width="700" }
 
-    ![alt text](/assets/img/git-003-6.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-6.webp){: width="700" }
 
     Una vez agregados, si ejecutas git status de nuevo, verás que los archivos ahora están en verde, listos para ser "confirmados" o guardados.
 
@@ -100,7 +100,7 @@ Una vez dentro, estamos listos para comenzar.
     git commit -m "Primer commit: inicializando el proyecto"
     ```
 
-    ![alt text](/assets/img/git-003-7.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-003-7.webp){: width="700" }
 
     Al ejecutar este comando, estás guardando de forma permanente los cambios que preparaste con git add.
 

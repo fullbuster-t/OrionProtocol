@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Descubre el modelo 4+1 de Kruchten, un enfoque esencial en arquitectura de software. Aprende sobre sus cinco vistas (lógica, de desarrollo, proceso, física y escenarios) y cómo se usa en el diseño de proyectos.
 description: A pesar de ser un enfoque con varios años, el modelo 4+1 sigue siendo una herramienta muy útil en el diseño y la arquitectura de software.....
-img: /assets/img/arq-017.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-017.webp
 ---
 
 ---
@@ -16,7 +16,7 @@ A pesar de ser un enfoque con varios años, el **modelo 4+1** sigue siendo una h
 
 El modelo incluye la **vista lógica**, la **vista de desarrollo**, la **vista de proceso** y la **vista física**. El elemento clave, que lo diferencia y le da el nombre de "+1", es la **vista de escenarios**, que integra y relaciona las cuatro vistas principales, facilitando la comprensión para audiencias no técnicas.
 
-![alt text](/assets/img/arq-017-1.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-017-1.webp){: width="600" }
 
 ### Vistas del modelo 4+1: Un enfoque práctico
 A continuación, detallamos cada una de las cinco vistas del modelo 4+1 para que comprendas su función y por qué este enfoque es tan relevante en la arquitectura de software.
@@ -36,7 +36,7 @@ A continuación, detallamos cada una de las cinco vistas del modelo 4+1 para que
 - **Vista de escenarios: El +1 que lo cambia todo**    
     Si bien las cuatro vistas anteriores son esenciales, la vista de escenarios es la que las une y las hace comprensibles para todos, especialmente para los interesados no técnicos como clientes y gerentes. Esta vista contiene **casos de uso** y **escenarios de interacción** que describen cómo el sistema se comporta en situaciones específicas.
 
-    ![alt text](/assets/img/arq-017-2.webp){: width="600" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-017-2.webp){: width="600" }
 
     Los escenarios ilustran flujos de trabajo clave y demuestran cómo las cuatro vistas se coordinan para lograr un objetivo. Al simplificar la complejidad de las vistas técnicas, esta vista permite a las personas sin conocimientos de programación entender el valor y la funcionalidad del sistema. La **vista de escenarios** es crucial para validar la arquitectura con los **stakeholders** y para asegurar que el diseño cumple con los requisitos del negocio.
 

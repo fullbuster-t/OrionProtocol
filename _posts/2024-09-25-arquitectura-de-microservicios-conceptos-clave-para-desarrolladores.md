@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Explora qué es la arquitectura de microservicios, sus principios clave y cuándo es la mejor opción para tu proyecto de software. Descubre sus ventajas y desventajas.
 description: La arquitectura de microservicios es una de las topologías más populares en el desarrollo de software actual. Permite construir aplicaciones como una colección de servicios pequeños, independientes y débilmente acoplados.....
-img: /assets/img/arq-014.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-014.webp
 ---
 
 ---
@@ -19,7 +19,7 @@ Como en cualquier arquitectura, la **topología de microservicios** define la es
 
 A diferencia de la **arquitectura orientada a servicios (SOA)**, los microservicios no comparten librerías, bases de datos ni almacenamiento. Este **desacoplamiento** total es una de sus principales fortalezas, lo que facilita el desarrollo, el despliegue y el mantenimiento.
 
-![alt text](/assets/img/arq-014-1.webp){: width="700" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-014-1.webp){: width="700" }
 
 Gracias a esta independencia, la **arquitectura de microservicios** ha ganado popularidad. Permite que múltiples equipos de desarrollo trabajen de forma colaborativa en el mismo proyecto sin interferencias. Además, es una arquitectura altamente escalable, resiliente y de fácil evolución. Si bien estas ventajas son atractivas, su implementación puede ser compleja y costosa, requiriendo una inversión significativa en equipos y recursos.
 
@@ -37,7 +37,7 @@ La elección de una arquitectura de software debe basarse en los requisitos del 
 - **Proyectos sencillos**: Si tu proyecto es pequeño o mediano y no presenta requisitos complejos, optar por microservicios puede añadir una complejidad innecesaria. Una **arquitectura monolítica** sería más fácil de gestionar y menos costosa en estos casos.
 - **Rendimiento crítico**: Aunque los microservicios ofrecen beneficios en escalabilidad, pueden generar una sobrecarga debido a la latencia en la comunicación entre los servicios. En sistemas donde el **rendimiento extremo** es crucial, una arquitectura monolítica, con llamadas internas más rápidas, puede ser más eficiente.
 
-![alt text](/assets/img/arq-014-2.webp){: width="900" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-014-2.webp){: width="900" }
 
 La arquitectura de microservicios es una herramienta poderosa para proyectos grandes y complejos que requieren escalabilidad, modularidad y resiliencia. Sin embargo, su complejidad y costo la hacen menos adecuada para proyectos más pequeños. La clave está en analizar los requisitos y el contexto del proyecto para tomar la decisión correcta.
 

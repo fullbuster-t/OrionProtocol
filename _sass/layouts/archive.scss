@@ -73,3 +73,15 @@
       display: none;
     }
   }
+
+// Configuración para exportar a pdf
+@media print {
+  .header__flex, .main__left, .main__right, .post__navigation { 
+    display: none; 
+  }
+  
+  article { 
+    font-size: 12pt; 
+  }
+
+}

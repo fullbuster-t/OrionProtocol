@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Descubre los tipos de redes de computadoras, desde las redes personales (PAN) hasta el vasto Internet (WAN). Comprende su evolución y funcionalidad en este post técnico.
 description: En el vasto universo de la conectividad, las redes de computadoras son los hilos invisibles que conectan nuestros dispositivos.....
-img: /assets/img/net-001.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-001.webp
 ---
 
 ---
@@ -23,7 +23,7 @@ La aparición de los primeros dispositivos electrónicos fue el inicio de esta r
 
 A medida que creció la necesidad de compartir recursos entre más dispositivos, surgieron las **Redes de Área Local (LAN - Local Area Network)**. Estas redes son el pilar de la conectividad en hogares, oficinas y escuelas. Permiten que computadoras, impresoras, servidores y otros dispositivos dentro de un área geográfica limitada, como un edificio, se comuniquen entre sí. Las LAN pueden variar en tamaño, desde la conexión de dos computadoras hasta redes empresariales que conectan cientos o miles de dispositivos en un mismo campus.
 
-![alt text](/assets/img/net-001-1.webp){: width="400" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-001-1.webp){: width="400" }
 
 La tecnología Wi-Fi hizo posible las **Redes de Área Local Inalámbricas (WLAN - Wireless Local Area Network)**. Estas redes ofrecen la misma funcionalidad que una LAN tradicional, pero sin la necesidad de cables físicos, lo que brinda mayor flexibilidad y movilidad. Las redes WLAN fueron el punto de partida para que la conectividad se expandiera por cualquier lugar de nuestras casas y edificios.
 

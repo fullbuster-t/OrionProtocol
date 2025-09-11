@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Un bit es la unidad más pequeña de datos. Descubre qué es un bit, cómo funciona el código binario y por qué es la base de toda la información digital que usamos a diario.
 description: Cuando navegamos por internet, consultamos el tiempo o vemos un video, estamos utilizando bits.....
-img: /assets/img/net-003.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-003.webp
 ---
 
 --- 
@@ -23,7 +23,7 @@ Mientras los humanos interpretamos información a través de palabras e imágene
 Un ejemplo sencillo es un interruptor de luz: "encendido" representa el valor **1**, y "apagado" el valor **0**.
 
 
-![alt text](/assets/img/net-003-1.webp){: width="400" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-003-1.webp){: width="400" }
 
 ### De los Bits a la información legible
 Todos los dispositivos, desde un ratón hasta una impresora, trabajan con bits.

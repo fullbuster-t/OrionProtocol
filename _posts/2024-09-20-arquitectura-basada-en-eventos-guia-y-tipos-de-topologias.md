@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Explora la arquitectura basada en eventos (EDA) y sus topologías principales - Broker y Mediador. Descubre cómo desacoplar tus sistemas, mejorar la escalabilidad y manejar la comunicación asíncrona.
 description: La arquitectura basada en eventos (EDA, por sus siglas en inglés, Event-Driven Architecture) es un estilo de arquitectura de software que utiliza eventos para desacoplar y desencadenar la comunicación entre los distintos servicios y componentes de un sistema.....
-img: /assets/img/arq-012.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-012.webp
 ---
 
 ---
@@ -18,7 +18,7 @@ Este enfoque arquitectónico no es exclusivo de un solo sistema; puede utilizars
 
 En la **arquitectura basada en eventos** existen dos **topologías** principales para orquestar la comunicación:
 
-![alt text](/assets/img/arq-012-1.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-012-1.webp){: width="600" }
 
 1. **Topología Broker**
 
@@ -41,7 +41,7 @@ En la **arquitectura basada en eventos** existen dos **topologías** principales
     - **Manejo de errores complejo**: No hay un control central sobre el flujo de trabajo, lo que dificulta la detección de errores o la pérdida de información.
     - **Dificultad de depuración**: Sin una figura central que orqueste, es complicado trazar la ruta de un evento a través de múltiples servicios.
 
-    ![alt text](/assets/img/arq-012-2.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-012-2.webp){: width="700" }
 
 2. **Topología Mediador**    
 
@@ -58,7 +58,7 @@ En la **arquitectura basada en eventos** existen dos **topologías** principales
 
     Este proceso permite monitorear de cerca todo el **flujo de trabajo** y asegurar su correcta ejecución.
 
-    ![alt text](/assets/img/arq-012-3.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-012-3.webp){: width="700" }
 
     *Ventajas de la topología Mediador:*
     - **Control del flujo**: El mediador tiene una visión completa del flujo de trabajo, facilitando la auditoría y el control.
@@ -74,7 +74,7 @@ En la **arquitectura basada en eventos** existen dos **topologías** principales
 ### ¿Qué pasa con la comunicación síncrona?
 Aunque la **EDA** es intrínsecamente asíncrona, a veces se necesita una respuesta inmediata. Para esos casos, se puede implementar un patrón de comunicación "Request-Reply" que simula una comunicación **pseudosíncrona**.
 
-![alt text](/assets/img/arq-012-4.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-012-4.webp){: width="600" }
 
 Este patrón funciona de la siguiente manera:
 1.	Un **productor de eventos** genera un mensaje de "solicitud" y lo envía a una **cola de mensajes** para que el consumidor lo procese.
@@ -98,7 +98,7 @@ Este método permite mantener los beneficios de la arquitectura basada en evento
 - Los procesos requieren la ejecución de múltiples pasos de forma muy estricta y secuencial, donde cualquier fallo en un paso detendría toda la cadena de forma crítica.
 - Estás construyendo una aplicación simple con un solo monolito donde el desacoplamiento no es una prioridad.
 
-![alt text](/assets/img/arq-012-5.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-012-5.webp){: width="600" }
 
 En conclusión, la arquitectura basada en eventos ofrece una manera poderosa y flexible de construir sistemas resilientes y escalables. La elección entre las topologías Broker y Mediador dependerá de la complejidad de tu flujo de trabajo y del nivel de control que necesites sobre la orquestación de tus eventos.
 

@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Guía rápida sobre los requisitos de software. Aprende a diferenciar funcionalidades principales de las de soporte y por qué entender el problema es el paso más importante en el desarrollo.
 description: El desarrollo de software comienza con una pregunta fundamental - ¿qué debe hacer el software? A esta pregunta la conocemos como los requisitos de software o requisitos funcionales.....
-img: /assets/img/arq-006.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-006.webp
 ---
 
 ---

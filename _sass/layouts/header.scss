@@ -125,6 +125,10 @@
       @media (max-width: 768px) {
         order: 3;
       }
+
+      @media (max-width: 550px) {
+        display: none;
+      }
     }
   
     &__icon {

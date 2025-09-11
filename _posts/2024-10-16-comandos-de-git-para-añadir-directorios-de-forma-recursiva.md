@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Aprende a usar Git para agregar directorios y subdirectorios de forma recursiva. Mejora tu control de versiones y mantén tu repositorio organizado con esta guía práctica.
 description: Ahora, en cuanto a la carpeta de archivos de los usuarios y el archivo .gitkeep, realizamos los pasos para añadirlos al stage (escenario) y, posteriormente, ejecutamos el commit correspondiente.....
-img: /assets/img/git-010.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-010.webp
 ---
 
 ---

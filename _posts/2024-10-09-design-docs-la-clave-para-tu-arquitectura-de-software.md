@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Los design docs son esenciales en la ingeniería de software. Descubre qué son, por qué y cuándo usarlos para planificar y optimizar tus proyectos, reduciendo errores y mejorando la colaboración del equipo.
 description: Los design docs son documentos técnicos esenciales en el desarrollo de software. Sirven como una brújula para el equipo, detallando una nueva característica, funcionalidad o sistema.....
-img: /assets/img/arq-020.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-020.webp
 ---
 
 ---
@@ -16,7 +16,7 @@ Los **design docs** son documentos técnicos esenciales en el **desarrollo de so
 
 A menudo, estos documentos trascienden la mera arquitectura, abarcando procesos de implementación, casos de uso y decisiones clave. La meta final es responder a tres preguntas cruciales: qué se va a hacer, por qué es necesario y cómo se planea ejecutarlo.
 
-![alt text](/assets/img/arq-020-1.webp){: width="750" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-020-1.webp){: width="750" }
 
 ### ¿Qué Contiene un Design Document?
 Un **design doc** efectivo no es un simple resumen; es un plan detallado. Si bien la estructura puede variar, los componentes clave que a menudo se incluyen son:

@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Explora qué es la arquitectura orientada a servicios (SOA), sus topologías, granularidad y cómo diseñar sistemas robustos y escalables con servicios independientes.
 description: La arquitectura orientada a servicios (SOA) es un paradigma de diseño de software que estructura una aplicación en componentes modulares e independientes.....
-img: /assets/img/arq-013.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-013.webp
 ---
 
 ---
@@ -25,26 +25,26 @@ En su configuración más básica, la **arquitectura SOA** se compone de:
 - **Servicios (Services)**: Son los componentes modulares y autosuficientes. Están desarrollados de manera independiente y se comunican con la base de datos para la lectura y escritura de información.
 - **Base de Datos (Database)**: Almacena los datos del sistema.
 
-![alt text](/assets/img/arq-013-1.webp){: width="500" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-013-1.webp){: width="500" }
 
 Esta topología básica puede ser muy útil para sistemas sencillos, pero a medida que la complejidad crece, es necesario implementar variantes más sofisticadas para gestionar la comunicación y la seguridad.
 
 ### Topologías de la Arquitectura SOA
 La arquitectura SOA no es monolítica; tiene distintas variantes que se adaptan a las necesidades específicas de un proyecto.
 
-![alt text](/assets/img/arq-013-2.webp){: width="650" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-013-2.webp){: width="650" }
 
 ### Topología con Capa de Comunicación (API)
 Una de las primeras variantes es la que añade una **capa de comunicación** o **API** (Application Programming Interface). Esta capa actúa como un intermediario, separando las responsabilidades de comunicación de la interfaz de usuario. Al centralizar la comunicación a través de una API, obtenemos mayor control sobre el flujo de datos. En esta **topología**, la interfaz de usuario llama a los servicios a través de la API, que a su vez se encarga de gestionar los cambios en la **base de datos**.
 
 Esta separación es clave para implementar medidas de seguridad como un rate limiter, que minimiza los riesgos de **ataques cibernéticos** al controlar el número de peticiones por unidad de tiempo.
 
-![alt text](/assets/img/arq-013-3.webp){: width="650" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-013-3.webp){: width="650" }
 
 ### Topología con Separación por Dominio
 En esta variante, se hace énfasis en la separación de la interfaz de usuario por **dominios de negocio** o funcionalidades. Por ejemplo, una interfaz podría estar dedicada a la gestión de "Pedidos" y otra a la de "Inventario". Esta **separación por dominios** se traduce también en una distinción entre los servicios que se conectan a estas interfaces. Esto es ideal para aplicaciones grandes y complejas, donde distintos equipos de desarrollo trabajan en áreas de negocio separadas.
 
-![alt text](/assets/img/arq-013-4.webp){: width="650" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-013-4.webp){: width="650" }
 
 ### Topología con Separación Granular
 La última variante, y una de las más avanzadas, introduce una **separación granular** por servicios y dominios. En este modelo, es común que cada servicio tenga su propia **base de datos** dedicada. Esto es crucial porque no siempre tendremos una **base de datos monolítica**; en cambio, el sistema puede estar compuesto por bases de datos distintas (SQL, NoSQL, etc.) optimizadas para las necesidades de cada servicio. Esta independencia de datos ayuda a evitar la duplicidad y a gestionar bases de datos que, en un enfoque monolítico, serían demasiado complejas.
@@ -52,7 +52,7 @@ La última variante, y una de las más avanzadas, introduce una **separación gr
 ### La Granularidad de los Servicios
 Una vez que se entienden las topologías, el siguiente paso es comprender la **granularidad de los servicios**, que se refiere al tamaño y alcance de cada uno. Es un factor crítico en el diseño de un sistema basado en **SOA**. Un servicio muy grande podría ser difícil de mantener, mientras que uno muy pequeño podría generar un exceso de comunicación entre componentes.
 
-![alt text](/assets/img/arq-013-5.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-013-5.webp){: width="600" }
 
 Hay dos enfoques de diseño para definir la granularidad:
 - **Diseño por Capas**: Cada servicio tiene una arquitectura interna bien definida, con tres capas principales:
@@ -64,7 +64,7 @@ Hay dos enfoques de diseño para definir la granularidad:
 ### Resolviendo Problemas de Concurrencia
 Cuando se tienen múltiples servicios que acceden a una **base de datos**, el flujo de peticiones puede generar problemas de concurrencia o de corrupción de datos. Afortunadamente, existen soluciones para mitigar estos riesgos:
 
-![alt text](/assets/img/arq-013-6.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-013-6.webp){: width="600" }
 
 - **Federación de Librerías**: Consiste en la integración de librerías mediante el trabajo colaborativo. Son librerías compartidas que se integran en los servicios que las necesiten. Esto ayuda a mantener la consistencia y a reducir la duplicidad de código en funciones comunes.
 - **Partición en la Base de Datos**: Similar a la partición de discos, este método busca dividir los datos en fragmentos más pequeños, llamados shards, que se distribuyen en diferentes tablas o servidores. La **partición de bases de datos** mejora la escalabilidad, el rendimiento y la tolerancia a fallos.
@@ -72,7 +72,7 @@ Cuando se tienen múltiples servicios que acceden a una **base de datos**, el fl
 ### ¿Cuándo Implementar una Arquitectura SOA?
 La decisión de usar una **arquitectura SOA** depende de la complejidad y los requisitos del proyecto.
 
-![alt text](/assets/img/arq-013-7.webp){: width="650" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-013-7.webp){: width="650" }
 
 - **Usar SOA cuando**:
     - Necesitas que los componentes de tu sistema sean reutilizables.

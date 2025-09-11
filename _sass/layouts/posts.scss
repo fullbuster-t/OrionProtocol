@@ -159,10 +159,18 @@
   font-size: 4rem;
   color: $primaryColor;
   text-align: center;
+
+  @media (max-width: 480px) {
+    font-size: 2rem;
+  }
 }
 
 .post__navtitle {
   color: $primaryColor;
   font-weight: 900;
   text-align: center;
+
+  @media (max-width: 480px) {
+    display: none;
+  }
 }

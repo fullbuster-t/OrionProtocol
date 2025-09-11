@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 meta_description: Descubre qué es la topología de arquitectura de software y los tipos más comunes. Explora las arquitecturas monolítica, de microservicios, en capas y más, con ejemplos prácticos.
 tags: [Fundamentos de arquitectura de software]
 description: La topología de arquitectura de software se puede definir como la composición abstracta de un sistema. Nos ayuda a representar las relaciones entre los componentes, o "nodos", y a visualizar la estructura general de una aplicación.....
-img: /assets/img/arq-009.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-009.webp
 ---
 
 ---
@@ -25,7 +25,7 @@ En esta topología, los componentes del sistema están integrados en un único b
     - La **escalabilidad** puede ser un desafío, ya que se debe escalar todo el sistema, incluso si solo una parte requiere más recursos.
 - Ejemplo: una aplicación web tradicional de un blog donde la presentación, el manejo de publicaciones y la base de datos están contenidos en un solo proyecto de código.
 
-![alt text](/assets/img/arq-009-1.webp){: width="250" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-009-1.webp){: width="250" }
 
 #### Arquitectura Cliente/Servidor
 Esta topología de software divide el sistema en dos componentes principales: el **cliente y el servidor**. El cliente interactúa con el usuario y envía solicitudes, mientras que el servidor gestiona la lógica de negocio, procesa las solicitudes y accede a los datos.
@@ -35,7 +35,7 @@ Esta topología de software divide el sistema en dos componentes principales: el
     - El servidor centraliza la lógica y los datos, facilitando su gestión y seguridad.
 - Ejemplo: una aplicación web donde el navegador actúa como cliente y un servidor web procesa las **solicitudes** de los usuarios, como en una tienda en línea.
 
-![alt text](/assets/img/arq-009-2.webp){: width="450" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-009-2.webp){: width="450" }
 
 #### Arquitectura de Microservicios
 A diferencia de la **arquitectura monolítica**, la **arquitectura de microservicios** divide el sistema en servicios pequeños, independientes y acoplados de forma individual. Cada microservicio se encarga de una funcionalidad específica y se comunica con otros a través de APIs.
@@ -45,7 +45,7 @@ A diferencia de la **arquitectura monolítica**, la **arquitectura de microservi
     - Mayor complejidad en la gestión y orquestación de los servicios.
 - Ejemplo: un sistema de comercio electrónico donde los servicios de pago, inventario y gestión de usuarios son microservicios separados que se comunican para procesar una compra.
 
-![alt text](/assets/img/arq-009-3.webp){: width="500" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-009-3.webp){: width="500" }
 
 #### Arquitectura en Capas
 La **topología en capas** organiza el sistema en estratos con responsabilidades específicas. Cada capa solo se comunica con la capa adyacente, creando un **flujo de datos** estructurado y predecible. Las capas más comunes son: presentación (UI), lógica de negocio y acceso a datos.
@@ -55,7 +55,7 @@ La **topología en capas** organiza el sistema en estratos con responsabilidades
     - Puede ser menos eficiente en sistemas con flujos de datos complejos.
 - Ejemplo: una aplicación empresarial donde la interfaz de usuario, la lógica de negocio y la base de datos están separadas en capas distintas, facilitando el desarrollo y el mantenimiento.
 
-![alt text](/assets/img/arq-009-4.webp){: width="500" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-009-4.webp){: width="500" }
 
 #### Arquitectura en Malla (Service Mesh)
 En una **arquitectura en malla**, los servicios están conectados de forma dinámica y flexible. A diferencia de las arquitecturas tradicionales que dependen de un intermediario central, **la malla de servicios** (service mesh) permite la comunicación directa entre los componentes, lo que optimiza el rendimiento y la resiliencia.
@@ -65,7 +65,7 @@ En una **arquitectura en malla**, los servicios están conectados de forma diná
     - Ideal para entornos de microservicios complejos.
 - Ejemplo: un sistema de microservicios que utiliza una malla de servicios para manejar la comunicación entre ellos sin tener que pasar por un **controlador central** o un **API Gateway**.
 
-![alt text](/assets/img/arq-009-5.webp){: width="500" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-009-5.webp){: width="500" }
 
 #### Arquitectura Orientada a Eventos (EDA)
 La arquitectura orientada a eventos (Event-Driven Architecture) se basa en la **comunicación a través de eventos**, donde un suceso desencadena la ejecución de uno o más componentes. Los servicios no se comunican directamente, sino que reaccionan a los eventos que se publican en un bus de eventos.
@@ -75,7 +75,7 @@ La arquitectura orientada a eventos (Event-Driven Architecture) se basa en la **
     - Los componentes son independientes y no tienen conocimiento directo unos de otros.
 - Ejemplo: un sistema de notificaciones que envía un correo electrónico o un mensaje de texto cuando se produce un evento específico, como la creación de una nueva cuenta de usuario o una compra.
 
-![alt text](/assets/img/arq-009-6.webp){: width="500" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-009-6.webp){: width="500" }
 
 ### ¿Cómo Elegir la Topología Correcta?
 La elección de una topología de arquitectura de software no es una decisión trivial. Dependerá de múltiples factores como el tamaño del equipo, el presupuesto, los requisitos de **escalabilidad** del sistema y la complejidad del proyecto. Por ejemplo, un proyecto pequeño y con un equipo reducido puede beneficiarse de una arquitectura monolítica, mientras que una aplicación a gran escala con múltiples equipos puede necesitar la flexibilidad de los microservicios.

@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Aprende a usar los comandos Git esenciales como git add, git reset, git commit y git log para gestionar tus proyectos de manera eficiente.
 description: En el mundo del desarrollo de software, la gestión de versiones es crucial. Git es la herramienta más popular para esta tarea, permitiendo a los desarrolladores llevar un registro de los cambios en su código.....
-img: /assets/img/git-007.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-007.webp
 ---
 
 ---
@@ -19,7 +19,7 @@ En el mundo del desarrollo de software, la **gestión de versiones** es crucial.
 
     Para incluir este archivo en tu control de versiones, el primer paso es crearlo y añadirle contenido. Por ejemplo:
 
-    ![alt text](/assets/img/git-007-1.webp){: width="600" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-1.webp){: width="600" }
 
     Una vez que el archivo está listo, se debe añadir al área de preparación o stage de Git. Este es un paso intermedio donde se seleccionan los cambios que se incluirán en el próximo commit.
 
@@ -27,7 +27,7 @@ En el mundo del desarrollo de software, la **gestión de versiones** es crucial.
     git add Readme.md
     ```
 
-    ![alt text](/assets/img/git-007-2.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-2.webp){: width="700" }
 
 2. **Deshacer cambios en el stage**    
     Si cambias de opinión y ya no quieres incluir el archivo en el próximo commit, puedes revertir esta acción con un simple comando:
@@ -36,11 +36,11 @@ En el mundo del desarrollo de software, la **gestión de versiones** es crucial.
     git reset Readme.md
     ```
 
-    ![alt text](/assets/img/git-007-3.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-3.webp){: width="700" }
 
     Este comando mueve el archivo del stage al estado de **untracked**, lo que significa que Git ya no lo tiene en cuenta para la próxima confirmación. Como puedes ver en herramientas como VS Code, el archivo volverá a su estado original, indicando que no está siendo rastreado.
 
-    ![alt text](/assets/img/git-007-4.webp){: width="600" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-4.webp){: width="600" }
 
 3. **El comando git commit optimizado**    
     Normalmente, después de git add, se ejecuta git commit para confirmar los cambios. Sin embargo, si un archivo ya ha sido rastreado previamente por Git (es decir, ya se ha incluido en un **commit** anterior), es posible combinar estos dos pasos en una sola línea.
@@ -51,7 +51,7 @@ En el mundo del desarrollo de software, la **gestión de versiones** es crucial.
     git commit -am “Readme updated”
     ```
 
-    ![alt text](/assets/img/git-007-5.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-5.webp){: width="700" }
 
     Es importante recordar que este comando solo funciona con archivos que ya han sido rastreados. Si intentas usarlo con un archivo nuevo, obtendrás un error, ya que Git no sabe qué archivo estás tratando de confirmar.
 
@@ -62,24 +62,24 @@ En el mundo del desarrollo de software, la **gestión de versiones** es crucial.
     git log
     ```
 
-    ![alt text](/assets/img/git-007-6.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-6.webp){: width="700" }
 
     El git log proporciona información detallada sobre cada commit, incluyendo:
 
     - **Hash**: Un identificador único (una cadena de caracteres alfanumérica) para cada commit. Nunca habrá dos commits con el mismo hash.
-    ![alt text](/assets/img/git-007-7.webp){: width="550" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-7.webp){: width="550" }
 
     - **HEAD**: Un puntero que indica el commit actual en el que se encuentra tu rama de trabajo.
-    ![alt text](/assets/img/git-007-8.webp){: width="550" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-8.webp){: width="550" }
 
     - **Autor**: El nombre y correo electrónico de la persona que realizó el commit.
-    ![alt text](/assets/img/git-007-9.webp){: width="550" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-9.webp){: width="550" }
 
     - **Fecha**: La fecha y hora exactas en que se hizo el commit.
-    ![alt text](/assets/img/git-007-10.webp){: width="550" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-10.webp){: width="550" }
 
     - **Mensaje**: Una breve descripción que acompaña al commit, explicando los cambios realizados.
-    ![alt text](/assets/img/git-007-11.webp){: width="550" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-007-11.webp){: width="550" }
 
 > Nota: Los commits se muestran en orden cronológico inverso, del más reciente al más antiguo.
 

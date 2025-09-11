@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Aprende a cambiar el nombre de la rama principal de Git de 'master' a 'main' con comandos sencillos. Guía para repositorios locales y configuración global.
 description: Git es una herramienta fundamental para el control de versiones, y su estructura se basa en el concepto de ramas.....
-img: /assets/img/git-006.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-006.webp
 ---
 
 ---
@@ -25,7 +25,7 @@ Este post te guiará a través de los comandos esenciales para renombrar la rama
     git branch
     ```
 
-    ![alt text](/assets/img/git-006-1.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-006-1.webp){: width="700" }
 
     Este comando listará todas las ramas de tu repositorio y marcará la rama activa.
 
@@ -35,7 +35,7 @@ Este post te guiará a través de los comandos esenciales para renombrar la rama
     git branch -m master main
     ```
 
-    ![alt text](/assets/img/git-006-2.webp){: width="700" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-006-2.webp){: width="700" }
 
     > Nota: Este cambio solo afecta al repositorio local actual. Los cambios no se reflejan en el repositorio remoto hasta que los subas.
 
@@ -71,7 +71,7 @@ Este post te guiará a través de los comandos esenciales para renombrar la rama
 
     Este comando crea una configuración global que indica a Git que, cada vez que ejecutes git init en un nuevo repositorio, la rama inicial se llamará automáticamente **main**, eliminando la necesidad de renombrarla manualmente.
 
-    ![alt text](/assets/img/git-006-3.webp){: width="700" }  
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-006-3.webp){: width="700" }  
 
-    ![alt text](/assets/img/git-006-4.webp){: width="400" }
+    ![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-006-4.webp){: width="400" }
 

@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Descubre cómo diseñar una arquitectura de software evolutiva. Aprende sobre la importancia de la documentación, la refactorización continua y las fitness functions para mantener tu sistema adaptable y escalable.
 description: El software, al igual que los organismos vivos, necesita evolucionar y adaptarse continuamente para mantenerse relevante.....
-img: /assets/img/arq-021.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-021.webp
 ---
 
 ---
@@ -21,7 +21,7 @@ Las **revisiones periódicas** son el contexto ideal para la refactorización. D
 
 Para garantizar que los cambios y refactorizaciones no rompan la funcionalidad existente, se utilizan **fitness functions** o funciones de aptitud. Estas herramientas son un mecanismo de validación que mide si una arquitectura cumple con sus objetivos. Actúan como un conjunto de pruebas automatizadas que verifican los atributos de diseño, como la escalabilidad, la seguridad o el rendimiento, asegurando que cada evolución mantenga la integridad del sistema.
 
-![alt text](/assets/img/arq-021-1.webp){: width="750" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-021-1.webp){: width="750" }
 
 ### Estrategias adicionales para la evolución de tu arquitectura
 Existen otras estrategias complementarias para fomentar una **arquitectura de software** flexible y adaptable:

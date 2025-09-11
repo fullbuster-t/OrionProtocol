@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Aprende los comandos esenciales de Git - git init, git add, git commit y git status. Una guía práctica para iniciar el control de versiones en tus proyectos.
 description: Este comando nos crea una carpeta .git, la cual contiene las referencias a todo lo que se tiene en el repositorio y sus futuras modificaciones.....
-img: /assets/img/git-005.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-005.webp
 ---
 
 ---

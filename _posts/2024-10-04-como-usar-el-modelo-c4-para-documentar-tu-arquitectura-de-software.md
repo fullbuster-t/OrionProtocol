@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Aprende a documentar la arquitectura de software con el Modelo C4. Esta guía práctica detalla los 4 niveles de abstracción para mejorar la comunicación entre equipos.
 description: El Modelo C4 es una técnica de documentación de arquitectura de software que permite visualizar y entender el diseño de un sistema en diferentes niveles de abstracción.....
-img: /assets/img/arq-018.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-018.webp
 ---
 
 ---
@@ -16,7 +16,7 @@ El **Modelo C4** es una **técnica de documentación de arquitectura** de softwa
 ### El Modelo C4 para la arquitectura de software: Una guía práctica
 El Modelo C4 es una técnica de documentación de arquitectura de software que permite describir, de manera efectiva, el diseño de un sistema en diferentes niveles de abstracción. Su nombre proviene de los cuatro niveles que lo componen: **Contexto**, **Contenedor**, **Componentes** y **Código**. A diferencia de otros enfoques, el Modelo C4 parte de la perspectiva del usuario y de su interacción con el sistema, lo que facilita la comprensión del funcionamiento general del proyecto. Esta metodología asegura que tanto el equipo técnico como las partes interesadas no técnicas estén alineadas en cuanto a los objetivos y **funcionalidades del software**.
 
-![alt text](/assets/img/arq-018-1.webp){: width="650" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-018-1.webp){: width="650" }
 
 ### Los 4 niveles de abstracción del Modelo C4
 El Modelo C4 se divide en cuatro niveles de detalle, cada uno ofreciendo una perspectiva distinta y complementaria del sistema.

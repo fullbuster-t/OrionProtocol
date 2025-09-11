@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Aprende a diferenciar la arquitectura del diseño de software. Conoce las responsabilidades del arquitecto y del desarrollador y cómo colaborar para construir sistemas sólidos.
 description: En el desarrollo de software, es crucial entender la distinción entre *rquitectura de software y diseño de software, así como las responsabilidades de cada una.....
-img: /assets/img/arq-003.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-003.webp
 ---
 
 --- 
@@ -16,7 +16,7 @@ En el **desarrollo de software**, es crucial entender la distinción entre **arq
 
 A menudo, la línea que separa ambas disciplinas no está claramente definida. Sin embargo, podemos entender sus roles y responsabilidades en el ciclo de vida del desarrollo. Mientras la **arquitectura** establece la estructura fundamental del sistema, el **diseño** se enfoca en los detalles internos de sus componentes.
 
-![alt text](/assets/img/arq-003-1.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-003-1.webp){: width="600" }
 
 En el gráfico anterior, la izquierda representa las decisiones de **arquitectura de software** y la parte superior derecha, las de **diseño de software**. El centro del gráfico ilustra el punto de colaboración entre ambos roles.
 
@@ -33,7 +33,7 @@ Veamos un ejemplo práctico:
 ### Los Roles del Arquitecto y el Desarrollador
 Como se puede observar, los roles clave en este contexto son el **desarrollador** y el **arquitecto**. Ambos son cruciales, pero con responsabilidades distintas.
 
-![alt text](/assets/img/arq-003-2.webp){: width="700" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-003-2.webp){: width="700" }
 
 Las principales funciones del **arquitecto de software** son:
 - Determinar las características del sistema, derivadas de los requisitos de negocio.

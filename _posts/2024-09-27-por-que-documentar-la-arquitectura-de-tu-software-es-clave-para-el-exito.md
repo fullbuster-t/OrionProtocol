@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Descubre la importancia de la documentación de la arquitectura de software. Aprende por qué es clave para la comunicación, la colaboración y el mantenimiento de tu proyecto.
 description: Una de las responsabilidades clave de un arquitecto de software es la documentación de la arquitectura.....
-img: /assets/img/arq-015.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-015.webp
 ---
 
 ---

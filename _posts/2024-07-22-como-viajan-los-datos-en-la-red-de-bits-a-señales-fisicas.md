@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Descubre los medios de transmisión de red - cables de cobre, fibra óptica y ondas inalámbricas. Aprende cómo la Capa Física convierte bits en señales para enviar datos.
 description: Cuando los datos son transformados en códigos o series de bits, estos deben ser convertidos en señales para ser transmitidos a su destino a través de la red.....
-img: /assets/img/net-004.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-004.webp
 ---
 
 --- 
@@ -45,6 +45,6 @@ Cada medio de transmisión tiene sus desafíos. **La interferencia** es un probl
 En la transmisión inalámbrica, la **interferencia de otras redes Wi-Fi** o dispositivos puede afectar la velocidad. Configurar el router en un canal menos congestionado o usar redes de 5 GHz puede ayudar. La **atenuación**, que es la pérdida de intensidad de la señal a medida que viaja, es un factor limitante en todos los medios. En los cables de cobre, se usan repetidores para extender la distancia. En la fibra óptica, aunque la atenuación es mínima, se utilizan amplificadores ópticos en enlaces de muy larga distancia.
 
 
-![alt text](/assets/img/net-004-1.webp){: width="400" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-004-1.webp){: width="400" }
 
 En la mayoría de los hogares y pequeñas empresas, la transmisión de señales de red se hace a través de cables de cobre y conexiones inalámbricas (Wi-Fi). Las redes más grandes, por su parte, utilizan cables de **fibra óptica** para transportar señales de forma confiable a mayores distancias.

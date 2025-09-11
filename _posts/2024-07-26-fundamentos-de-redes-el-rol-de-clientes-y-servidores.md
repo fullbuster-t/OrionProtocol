@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Descubre qué son los hosts, clientes y servidores en redes. Comprende sus funciones y cómo interactúan en la arquitectura cliente-servidor para la comunicación de datos.
 description: A la hora de instalar una red, existen varias tendencias actuales, y estas son algunas de las más importantes.....
-img: /assets/img/net-006.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-006.webp
 ---
 
 --- 
@@ -14,7 +14,7 @@ img: /assets/img/net-006.webp
 ### Hosts, Clientes y Servidores: Comprendiendo los roles en la comunicación de redes
 En el mundo de las redes informáticas, cada dispositivo que se conecta y participa en la comunicación de datos se denomina **host**. Estos "anfitriones" son la base de cualquier red, ya que son los puntos finales que envían y reciben información. En las redes modernas, los hosts pueden adoptar diferentes roles, siendo los más comunes los de **clientes** y **servidores**. El software instalado en cada dispositivo es lo que determina la función que desempeñará en la red.
 
-![alt text](/assets/img/net-006-1.webp){: width="400" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-006-1.webp){: width="400" }
 
 ### El Rol del Cliente: El que Solicita la Información
 Un **cliente** es un tipo de host diseñado para solicitar servicios e información a un servidor. Piensa en tu navegador web (como Chrome, Firefox o Safari) como un ejemplo perfecto de software cliente. Cuando escribes la dirección de un sitio web, tu navegador envía una petición a un servidor para que le entregue la página. El cliente inicia la comunicación y espera una respuesta, lo que lo convierte en el actor principal de la interacción desde el punto de vista del usuario final.
@@ -32,7 +32,7 @@ Los servidores están diseñados para ser potentes y fiables, funcionando de for
 - **Servidor de Archivos**: Permite que los clientes accedan, compartan y gestionen archivos de forma centralizada.
 - **Servidor de Impresión**: Controla las impresoras conectadas en red y gestiona las solicitudes de impresión de los clientes.
 
-![alt text](/assets/img/net-006-2.webp){: width="650" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-006-2.webp){: width="650" }
 
 ### La Relación Cliente-Servidor: Petición y Respuesta
 La interacción entre un cliente y un servidor es el pilar de la comunicación en internet. El modelo se basa en un ciclo simple:

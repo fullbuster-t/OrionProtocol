@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Aprende qué son los Architecture Decision Records (ADR) y cómo te ayudan a documentar decisiones clave de arquitectura de software. Mejora la transparencia y trazabilidad en tu equipo.
 description: Un Architecture Decision Record (ADR) es un documento conciso que captura una decisión arquitectónica significativa, el contexto en el que se tomó, las opciones que se consideraron y las consecuencias de dicha decisión.....
-img: /assets/img/arq-019.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-019.webp
 ---
 
 ---
@@ -16,7 +16,7 @@ Un **Architecture Decision Record (ADR)** es un documento conciso que captura un
 
 El propósito fundamental de los ADRs es documentar el **razonamiento** detrás de las **elecciones arquitectónicas**, permitiendo a los nuevos miembros del equipo entender rápidamente la historia del proyecto y facilitando la **toma de decisiones futuras**. Un ADR no es solo una descripción de "lo que se hizo", sino una explicación de "por qué se hizo".
 
-![alt text](/assets/img/arq-019-1.webp){: width="750" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-019-1.webp){: width="750" }
 
 ### Partes fundamentales de un ADR
 Un **Architecture Decision Record** se estructura típicamente en las siguientes secciones para asegurar que toda la información relevante quede registrada de manera clara y organizada:

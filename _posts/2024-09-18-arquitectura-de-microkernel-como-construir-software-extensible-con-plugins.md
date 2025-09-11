@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Explora la arquitectura de microkernel o plug-in, un patrón de diseño que utiliza un núcleo mínimo y módulos externos para crear software flexible y extensible.
 description: La arquitectura de microkernel o micro-núcleo es un patrón de diseño de software centrado en un sistema o módulo central que realiza las funcionalidades principales.....
-img: /assets/img/arq-011.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-011.webp
 ---
 
 ---
@@ -22,7 +22,7 @@ Esta **topología de arquitectura** es similar a la forma en que funcionan los e
 ### Componentes Clave y Variaciones
 El corazón de esta **arquitectura de software** es el módulo central, que es una especie de "plantilla" o esqueleto para el sistema. Los plug-ins se diseñan para ajustarse a esta plantilla, permitiendo que el sistema crezca y evolucione en respuesta a nuevas necesidades o variaciones del negocio.
 
-![alt text](/assets/img/arq-011-1.webp){: width="500" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-011-1.webp){: width="500" }
 
 Por ejemplo, un sistema de facturación podría usar esta arquitectura para manejar diferentes leyes fiscales o regulaciones por estado. El **microkernel** manejaría la lógica de facturación estándar, mientras que cada plug-in se encargaría de las particularidades fiscales de un estado específico. Este enfoque modular permite adaptar el sistema a diferentes requisitos sin modificar el código central.
 
@@ -46,7 +46,7 @@ Es crucial saber identificar los escenarios correctos para implementar este patr
 - **Alta tolerancia a fallos**: Al ser una **arquitectura monolítica** en su esencia (un solo núcleo), un fallo en el módulo central puede afectar a todo el sistema. No se adapta bien a escenarios donde la tolerancia a fallos es una prioridad.
 - **Escalabilidad horizontal**: Es difícil escalar para manejar un gran número de peticiones de usuario. Dado que el sistema es monolítico en su núcleo, para crecer, todo el conjunto (núcleo y plug-ins) debe escalarse en conjunto, lo que puede ser ineficiente.
 
-![alt text](/assets/img/arq-011-2.webp){: width="500" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-011-2.webp){: width="500" }
 
 En resumen, la arquitectura de microkernel ofrece una solución poderosa para crear sistemas flexibles y adaptables. Sin embargo, su implementación requiere una cuidadosa planificación de la comunicación entre sus componentes para evitar los desafíos de rendimiento y escalabilidad.
 

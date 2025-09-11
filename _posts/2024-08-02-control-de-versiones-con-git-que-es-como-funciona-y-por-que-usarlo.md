@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Guía completa de Git, qué es el control de versiones, cómo funcionan los repositorios distribuidos y por qué es una herramienta esencial para tu desarrollo.
 description: Cuando se tiene un control de versiones, hacemos uso de una especie de máquina del tiempo, ya que, mediante ella, podremos viajar a distintas temporalidades dentro de un proyecto de programación.....
-img: /assets/img/git-001.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-001.webp
 ---
 
 --- 

@@ -6,7 +6,7 @@ categories: [Git y GitHub]
 tags: [Git]
 meta_description: Aprende a crear y usar alias en Git para simplificar comandos largos. Mejora tu flujo de trabajo y aumenta tu productividad. Ideal para desarrolladores.
 description: ¿Cansado de escribir comandos largos y repetitivos en Git? En este post te enseñaremos a usar alias de Git, una poderosa herramienta que te permitirá simplificar tu flujo de trabajo, ahorrar tiempo y aumentar tu productividad.....
-img: /assets/img/git-011.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/git-011.webp
 ---
 
 ---
@@ -24,7 +24,7 @@ Por ejemplo, para obtener una vista concisa del estado de tus archivos, sueles u
 git status --short
 ```
 
-![alt text](/assets/img/git-011-1.webp){: width="700" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-011-1.webp){: width="700" }
 
 Esta versión abreviada del comando **git status** solo muestra los archivos modificados, lo que es ideal para una inspección rápida. Sin embargo, el tiempo que ahorras al visualizar la información se pierde al escribir el comando completo una y otra vez. Aquí es donde los alias de Git demuestran su gran valor, permitiéndote abreviar comandos largos y complejos con una sintaxis mucho más corta y memorable.
 
@@ -42,7 +42,7 @@ Para un uso general, utiliza la configuración global:
 git config --global alias.s "status --short"
 ```
 
-![alt text](/assets/img/git-011-2.webp){: width="700" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/git-011-2.webp){: width="700" }
 
 La estructura del comando es la siguiente:
 

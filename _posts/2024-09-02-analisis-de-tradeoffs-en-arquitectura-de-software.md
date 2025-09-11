@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Aprende qué son los tradeoffs en la arquitectura de software con un ejemplo práctico de e-commerce. Compara tópicos vs. colas de mensajes y optimiza tus decisiones.
 description: Son conocidos como compensaciones (tradeoffs). En la arquitectura de software, todo es un tradeoff, por lo que es vital analizarlos para comprender sus ventajas y desventajas.....
-img: /assets/img/arq-004.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-004.webp
 ---
 
 ---
@@ -14,7 +14,7 @@ img: /assets/img/arq-004.webp
 ### ¿Qué es un Tradeoff en la Arquitectura de Software?
 Son conocidos como **compensaciones** (tradeoffs). En la arquitectura de software, todo es un tradeoff, por lo que es vital analizarlos para comprender sus ventajas y desventajas. Este post explora cómo aplicar este concepto en decisiones de diseño de software para construir sistemas robustos y eficientes.
 
-![alt text](/assets/img/arq-004-1.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-004-1.webp){: width="600" }
 
 Con la ayuda de este gráfico, podemos diferenciar los distintos tipos de tradeoffs:
 - **Tradeoffs de arquitectura**: Corresponden a decisiones con mayor impacto, que requieren un análisis más profundo y una dedicación considerable de tiempo. Estas decisiones son difíciles de revertir una vez implementadas.
@@ -23,7 +23,7 @@ Con la ayuda de este gráfico, podemos diferenciar los distintos tipos de tradeo
 ### Ejemplo Práctico: Comunicación en un E-commerce
 Imaginemos un caso práctico en un e-commerce, específicamente el carrito de compras, que necesita comunicarse con la pasarela de pago y el control de inventario.
 
-![alt text](/assets/img/arq-004-2.webp){: width="700" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-004-2.webp){: width="700" }
 
 Existen dos formas principales de implementar esta comunicación: **tópicos** y **colas de mensajes**.
 
@@ -36,7 +36,7 @@ En esta implementación, el carrito envía mensajes a través de colas independi
 ### Comparación de Ventajas y Desventajas
 Al analizar estas dos implementaciones, el concepto de tradeoff cobra sentido. Aquí comparamos sus características clave en términos de seguridad, rendimiento y escalabilidad.
 
-![alt text](/assets/img/arq-004-3.webp){: width="700" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-004-3.webp){: width="700" }
 
 #### Implementación por Tópicos
 - **Ventajas**:
@@ -51,7 +51,7 @@ Al analizar estas dos implementaciones, el concepto de tradeoff cobra sentido. A
 - **Desventajas**:
     - **Mantenibilidad y acoplamiento**: A medida que el número de servicios aumenta, la gestión de múltiples colas se vuelve más compleja, dificultando el mantenimiento. Si un mensaje debe cambiar, es necesario coordinar el cambio en múltiples colas y con múltiples consumidores.
 
-![alt text](/assets/img/arq-004-4.webp){: width="800" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/arq-004-4.webp){: width="800" }
 
 En el ejemplo del e-commerce, la **seguridad** podría tener mayor importancia que la **extensibilidad**. Por ello, la elección de una cola de mensajes podría ser el tradeoff más adecuado, a pesar de sus desventajas en mantenibilidad. La clave es entender que no hay una única solución correcta, sino una decisión que mejor se alinee a los requisitos del sistema.
 

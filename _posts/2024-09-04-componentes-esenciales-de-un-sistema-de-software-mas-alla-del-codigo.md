@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Explora los componentes clave de un sistema de software - código fuente, pruebas, documentación, diseño y tecnologías. Más allá del código, descubre qué hace un software robusto.
 description: Un sistema de software es mucho más que solo el código fuente. Implica una serie de componentes clave que aseguran su calidad, mantenibilidad y éxito a largo plazo.....
-img: /assets/img/arq-005.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-005.webp
 ---
 
 ---

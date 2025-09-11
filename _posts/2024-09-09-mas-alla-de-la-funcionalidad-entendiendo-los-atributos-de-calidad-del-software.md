@@ -6,7 +6,7 @@ categories: [Desarrollo de software]
 tags: [Fundamentos de arquitectura de software]
 meta_description: Las características no funcionales son clave en la arquitectura de software. Descubre su impacto en la calidad, seguridad y rendimiento de un sistema, y cómo gestionar los tradeoffs.
 description: Las características no funcionales, comúnmente denominadas "características estructurales de calidad" o "arquitectónicas", son atributos de calidad que un sistema de software debe poseer.....
-img: /assets/img/arq-007.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/arq-007.webp
 ---
 
 --- 

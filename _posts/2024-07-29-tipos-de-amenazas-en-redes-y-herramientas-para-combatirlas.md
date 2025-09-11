@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Explora los principales tipos de amenazas de seguridad en redes, desde malware y phishing hasta ataques DDoS. Descubre cómo herramientas como firewalls y software antimalware te ayudan a proteger tu red y datos.
 description: En el ámbito de la seguridad informática, es crucial entender las diferentes amenazas que pueden comprometer una red y las herramientas disponibles para protegerla.....
-img: /assets/img/net-007.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-007.webp
 ---
 
 --- 

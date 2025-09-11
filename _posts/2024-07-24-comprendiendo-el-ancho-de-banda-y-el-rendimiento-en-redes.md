@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Aprende las diferencias clave entre ancho de banda, rendimiento y latencia. Descubre cómo estos factores impactan la velocidad real de tu conexión de red y cómo puedes medirla.
 description: El **ancho de banda** es la capacidad teórica de un medio de red para transportar datos.....
-img: /assets/img/net-005.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-005.webp
 ---
 
 --- 
@@ -24,7 +24,7 @@ El ancho de banda digital mide la cantidad de información que puede fluir desde
 
 La capacidad de ancho de banda de un medio físico depende de sus propiedades (por ejemplo, fibra óptica vs. cable de cobre), las tecnologías actuales y las leyes de la física. A continuación, se presenta una tabla con las unidades de medida de ancho de banda más utilizadas:
 
-![alt text](/assets/img/net-005-1.webp){: width="650" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-005-1.webp){: width="650" }
 
 ### Rendimiento (Throughput): La velocidad real
 Mientras que el ancho de banda es la capacidad máxima, el **rendimiento** (throughput) es la velocidad real a la que se transfieren los datos. Si continuamos con la analogía de la tubería, el rendimiento es la cantidad de agua que realmente fluye a través de ella en un momento dado. No siempre coincide con el ancho de banda teórico, ya que muchos factores pueden reducir el flujo.

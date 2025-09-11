@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Aprende qué son las direcciones IP, cómo funcionan los octetos en IPv4 y la diferencia entre IP públicas y privadas. Incluye una guía sobre máscaras de subred y NAT.
 description: Las direcciones IP (Protocolo de Internet) son esenciales para la comunicación en red, ya que permiten identificar de forma única a cada dispositivo.....
-img: /assets/img/net-008.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-008.webp
 ---
 
 --- 
@@ -19,7 +19,7 @@ Una dirección IPv4 se compone de cuatro partes, cada una conocida como **octeto
 - **Parte de Red**: Los primeros tres octetos (XXX.XXX.XXX.0) identifican la red a la que pertenece el dispositivo. Todos los dispositivos en la misma red comparten esta parte de la dirección.
 - **Parte de Host**: El último octeto (0.0.0.XXX) es el identificador único de un dispositivo dentro de esa red específica.
 
-![alt text](/assets/img/net-008-1.webp){: width="200" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-008-1.webp){: width="200" }
 
 Por ejemplo, en la dirección 192.168.1.1, los primeros tres octetos (192.168.1) corresponden a la red, mientras que el último (1) identifica al host. Esta división es clave para el **routing** de datos, ya que el router solo necesita conocer la parte de red para dirigir el tráfico al segmento correcto antes de buscar el host específico.
 
@@ -29,7 +29,7 @@ Para una comprensión más profunda, considera los siguientes aspectos:
 - **Versiones de IP**: Actualmente, las dos versiones principales son **IPv4** e **IPv6**. IPv4, con sus 32 bits, es la más extendida, pero su número limitado de direcciones llevó al desarrollo de IPv6, que usa 128 bits para ofrecer un espacio de direcciones prácticamente ilimitado.
 - **El Octeto como Bloque de 8 Bits**: Un octeto es un bloque de 8 bits. Cada bit puede ser un **0** o un **1**, lo que en conjunto permite representar 256 valores diferentes (desde 00000000 hasta 11111111 en binario, equivalentes a **0 a 255** en decimal). Este sistema binario es la base de cómo se calculan y se asignan las direcciones IP.
 
-![alt text](/assets/img/net-008-2.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-008-2.webp){: width="600" }
 
 ### Profundizando: Máscaras de Subred y Direcciones Privadas
 Comprender los octetos es el primer paso, pero para entender cómo se diferencian las redes entre sí, debemos hablar de la **máscara de subred**.

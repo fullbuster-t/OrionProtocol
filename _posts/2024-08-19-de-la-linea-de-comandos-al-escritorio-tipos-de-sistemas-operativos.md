@@ -6,7 +6,7 @@ categories: [Redes]
 tags: [CCNA]
 meta_description: Descubre qué es un sistema operativo, su relación con el hardware y el kernel. Explora los tipos de interfaz como GUI y CLI, y sus funciones en dispositivos de red.
 description: Un sistema operativo (SO) es la interfaz esencial que media la comunicación entre el usuario y el hardware de una computadora. Su función principal es facilitar la navegación en el sistema de archivos.....
-img: /assets/img/net-009.webp
+img: https://orion-protocol.aj-martinez.com/assets/img/net-009.webp
 ---
 
 ---
@@ -30,7 +30,7 @@ La forma en que los usuarios interactúan con el sistema operativo se define por
 
 - **Interfaz de Línea de Comandos (CLI)**: Se basa en el texto. El usuario introduce comandos específicos a través de un teclado y recibe respuestas en forma de texto en la pantalla. Esta interfaz es preferida por administradores de sistemas, desarrolladores y usuarios avanzados por su rapidez y capacidad para automatizar tareas complejas. A menudo, se utiliza para configurar **dispositivos de red** o servidores.
 
-![alt text](/assets/img/net-009-1.webp){: width="600" }
+![alt text](https://orion-protocol.aj-martinez.com/assets/img/net-009-1.webp){: width="600" }
 
 ### El Sistema Operativo en dispositivos de red
 Aunque los sistemas operativos de dispositivos de red como routers y switches tienen funciones específicas, comparten principios básicos con los de computadoras personales. Sus objetivos principales son:
