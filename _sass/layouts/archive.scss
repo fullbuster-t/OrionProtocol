@@ -79,6 +79,10 @@
   .header__flex, .main__left, .main__right, .post__navigation { 
     display: none; 
   }
+
+  .main__center {
+    width: 100%;
+  }
   
   article { 
     font-size: 12pt; 
